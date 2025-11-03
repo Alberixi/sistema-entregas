@@ -1,0 +1,50 @@
+
+---
+
+## 🚀 Como Instalar
+
+1. **Clone ou baixe** este repositório
+2. Extraia na pasta do seu servidor local (ex: `htdocs/sistema_entregas/`)
+3. Acesse no navegador: `http://localhost/sistema_entregas/install.php`
+4. Siga as instruções para criar o banco de dados automaticamente
+5. Após a instalação, acesse `index.php` e comece a usar!
+
+> 💡 Requisitos: **PHP 7.4+**, **MySQL**, extensão **PDO** ativada.
+
+---
+
+## 🔓 Licença e Uso
+
+Este projeto é **100% livre** para:
+- 🎓 Estudo e aprendizado  
+- 🛠️ Adaptação e melhoria  
+- 🏢 Uso comercial em pequenos negócios
+
+### ⚠️ Nota Importante:
+**Não me responsabilizo por uso indevido, fraudes, ou má utilização deste sistema.**  
+O código é oferecido **"como está"**, sem garantias implícitas.
+
+### 🤝 Contribuições Educacionais
+Se você fizer melhorias:
+- **Deixe um comentário** explicando **o que foi feito**  
+- **Mostre como fazer** (passo a passo)  
+- Assim, **todos aprendem** e o conhecimento cresce!
+
+> 💡 Este projeto nasceu em um PC modesto, com persistência e fé.  
+> Que ele inspire outros a **nunca desistirem**.
+
+---
+
+## 🙏 Agradecimentos
+
+Agradeço a todas as comunidades, fóruns e pessoas que compartilham conhecimento livremente.  
+Especialmente àqueles que acreditam que **"classe social não define capacidade intelectual"**.
+
+---
+
+> ✨ **Persistir é uma escolha.**  
+> Este sistema é prova disso.
+
+Made with ❤️ and 💙 by **Projetos Ronnie**  
+🇧🇷 Brasil
+

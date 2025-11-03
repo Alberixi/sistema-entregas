@@ -1,0 +1,26 @@
+sistema_entregas/
+│
+├── 📄 index.php (Dashboard)
+├── 📄 install.php
+├── 📄 pedidos.php
+├── 📄 novo_pedido.php
+├── 📄 editar_pedido.php
+├── 📄 excluir_pedido.php
+├── 📄 motoboys.php
+├── 📄 editar_motoboy.php
+├── 📄 alterar_status_motoboy.php
+├── 📄 relatorios.php
+├── 📄 exportar_relatorios.php
+├── 📄 configuracoes.php
+├── 📄 suporte.php
+├── 📄 contato.php
+├── 📄 privacidade.php
+├── 📄 processar_contato.php
+├── 📄 exportar_dados.php
+│
+├── 📁 config/
+│   └── 📄 database.php
+│
+└── 📁 includes/
+    ├── 📄 header.php
+    └── 📄 footer.php

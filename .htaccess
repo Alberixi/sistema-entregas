@@ -1,0 +1,57 @@
+# ══════════════════════════════════════════════════════════════════════
+# Sistema de Entregas – .htaccess com Segurança Reforçada
+# Autor: Renato Burguer 💙 | Persistir é uma escolha.
+# ══════════════════════════════════════════════════════════════════════
+
+# ─── 1. Proteger arquivos sensíveis ───────────────────────────────────
+<FilesMatch "\.(env|ini|log|sql|db|sqlite|conf|config|htaccess|htpasswd|git|svn|DS_Store|json|yaml|yml|xml|bak|swp|swo|lock)$">
+    Require all denied
+</FilesMatch>
+
+# Bloquear acesso direto a pastas críticas
+RedirectMatch 403 ^/sec/config/
+RedirectMatch 403 ^/sec/includes/
+
+# Bloquear acesso direto ao instalador após uso
+# (recomenda-se excluir install.php após instalação, mas aqui está uma proteção extra)
+<Files "install.php">
+    # Permitir acesso apenas da rede local (opcional)
+    # Require ip 127.0.0.1
+    # Require ip ::1
+</Files>
+
+# ─── 2. Proteger contra exploração comum ───────────────────────────────
+# Bloquear scripts tentando ser executados em pastas de upload (não aplicável ainda, mas bom ter)
+Options -Indexes
+ServerSignature Off
+
+# Proteger contra injeção de headers
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+    Header unset Server
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "no-referrer-when-downgrade"
+</IfModule>
+
+# ─── 3. Regras de reescrita (mantendo sua lógica) ──────────────────────
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /sec/
+
+    # Evitar loop infinito
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Proteger: não reescrever arquivos ou pastas reais
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# ─── 4. Bloquear métodos perigosos ─────────────────────────────────────
+<LimitExcept GET POST HEAD>
+    Require all denied
+</LimitExcept>
