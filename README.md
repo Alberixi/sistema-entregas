@@ -2,7 +2,7 @@
 
 > **"Conhecimento não é crime, mas saiba usá-lo com sabedoria."**  
 > **"Desistir é um sentimento. Persistir é uma escolha."**  
-> — Renato Burguer 💙
+> — Criação De Ronnie Para Renato Burguer 💙
 
 Este é um sistema completo, moderno e responsivo para **gestão de entregas**, ideal para pizzarias, lanchonetes, farmácias, deliverys locais ou qualquer negócio que precise organizar pedidos e motoboys.
 
